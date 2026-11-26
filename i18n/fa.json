@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Darafsh",
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"skinname-lakeus": "لاکئوس",
@@ -11,6 +12,7 @@
 	"lakeus-color-scheme-option-os-label": "خودکار",
 	"lakeus-color-scheme-option-light-label": "روشن",
 	"lakeus-color-scheme-option-dark-label": "تیره",
+	"lakeus-theme-designer-reset-theme": "بازنشانی",
 	"lakeus-theme-designer-color-neutral": "رنگ خنثی",
 	"lakeus-theme-designer-color-warning": "رنگ هشدار",
 	"lakeus-theme-designer-color-error": "رنگ خطا",
