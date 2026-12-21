@@ -6,9 +6,11 @@
 		]
 	},
 	"lakeus-skin-desc": "[https://github.com/lakejason0 Lakejason0] دی ہک سادہ جلد، جیندا ناں انہاں دے ناولاں دے ہک کردار تے رکھیا ڳیا ہے",
+	"lakeus.css": "/* اتھاں آلی ساری CSS Lakeus سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"lakeus.js": "/* اتھاں آلی ساری جاوا اسکرپٹ Lakeus سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
 	"lakeus-openmainmenu": "وݙا مینو کھولو",
 	"lakeus-jumptocontent": "مواد تے ون٘ڄو",
-	"lakeus-articlecount": "{{PLURAL:$1|مضمون|مضمون}}",
+	"lakeus-articlecount": "{{PLURAL:$1|مضمون}}",
 	"lakeus-footermessage": "Lakeus Skin ولوں چلایا ویندے",
 	"lakeus-client-preferences-label": "شکل و صورت",
 	"lakeus-client-preferences-tooltip": "ورقے دی شکل وٹاؤ",
