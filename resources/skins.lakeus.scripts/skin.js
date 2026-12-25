@@ -90,7 +90,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 		$content.find( '.content-table > table' ).each( function () {
 			var $table = $( this ),
 				$wrapper = $table.parent().parent();
-			if ( $table.outerWidth() > $wrapper.outerWidth() ) {
+			// Use browser's native width to avoid off-by-0.5 errors (T402848)
+			if ( $table[ 0 ].offsetWidth > $wrapper[ 0 ].offsetWidth ) {
 				$wrapper.addClass( 'overflowed' );
 				setScrollClass( $table );
 			} else {
@@ -111,6 +112,13 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 
 				$container.find( '.content-table-left' ).height( tableHeight );
 				$container.find( '.content-table-right' ).height( tableHeight );
+			} else {
+				// Reset the shadow containers when the table no longer overflows (T427157)
+				$container = $( this ).parents( '.content-table-wrapper' );
+				if ( $container.length ) {
+					$container.find( '.content-table-left' ).height( 0 );
+					$container.find( '.content-table-right' ).height( 0 );
+				}
 			}
 		} );
 	}
